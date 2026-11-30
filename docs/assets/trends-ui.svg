@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Google Trends 选品分析页面示意图">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset="1" stop-color="#0d1524"/>
+    </linearGradient>
+    <linearGradient id="verdict" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13233a"/>
+      <stop offset="1" stop-color="#0e1829"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="560" fill="url(#tbg)"/>
+
+  <rect x="0" y="0" width="220" height="560" fill="#0b0f17"/>
+  <path d="M220 0V560" stroke="#5eead4" stroke-opacity="0.14"/>
+  <text x="24" y="42" fill="#f8fafc" font-family="Arial, sans-serif" font-size="15" font-weight="800">AI精品</text>
+  <text x="24" y="60" fill="#64748b" font-family="Arial, sans-serif" font-size="9" letter-spacing="1">YOUR AI SWISS ARMY KNIFE</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#94a3b8">
+    <text x="24" y="112">PULSE 行业情报</text>
+    <text x="24" y="152">AI 工具库</text>
+    <text x="24" y="192">GitHub 热榜</text>
+    <text x="24" y="232">副业雷达</text>
+  </g>
+  <rect x="12" y="252" width="196" height="36" rx="9" fill="#5eead4" opacity="0.12"/>
+  <text x="24" y="275" fill="#5eead4" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="700">Google Trends 分析</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#64748b">
+    <text x="24" y="312">蓝海市场挖掘</text>
+    <text x="24" y="352">外贸客户开发</text>
+  </g>
+
+  <text x="252" y="42" fill="#5eead4" font-family="Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="2">GOOGLE TRENDS  ·  SELECTION LAB</text>
+  <text x="252" y="70" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="800">今天这些热搜里，有没有能卖的东西？</text>
+
+  <g font-family="Arial, sans-serif" font-size="11" font-weight="700">
+    <rect x="1000" y="38" width="34" height="26" rx="7" fill="#5eead4" opacity="0.16"/>
+    <text x="1011" y="56" fill="#5eead4">日</text>
+    <rect x="1040" y="38" width="34" height="26" rx="7" fill="#5eead4"/>
+    <text x="1051" y="56" fill="#06231f">周</text>
+    <rect x="1080" y="38" width="34" height="26" rx="7" fill="#16233a"/>
+    <text x="1091" y="56" fill="#94a3b8">月</text>
+    <rect x="1120" y="38" width="34" height="26" rx="7" fill="#16233a"/>
+    <text x="1131" y="56" fill="#94a3b8">年</text>
+  </g>
+
+  <rect x="252" y="90" width="902" height="150" rx="16" fill="url(#verdict)" stroke="#5eead4" stroke-opacity="0.28"/>
+  <text x="284" y="132" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">近 7 天结论</text>
+  <text x="284" y="196" fill="#5eead4" font-family="Arial, sans-serif" font-size="52" font-weight="800">1</text>
+  <text x="320" y="196" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17">商品候选</text>
+  <text x="470" y="196" fill="#a78bfa" font-family="Arial, sans-serif" font-size="52" font-weight="800">5</text>
+  <text x="506" y="196" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17">消费线索</text>
+  <path d="M620 112V218" stroke="#334155"/>
+  <text x="648" y="136" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700">1 个品可直接测款，5 条词适合导购</text>
+  <text x="648" y="164" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">290 个去重词全量保留 · 非商品热点明确排除但可核对</text>
+  <text x="648" y="192" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11">每个数字都能点进明细，来源链接可点回原文</text>
+
+  <g font-family="Arial, sans-serif" font-size="10" font-weight="700">
+    <rect x="252" y="254" width="120" height="28" rx="14" fill="#16233a"/>
+    <text x="270" y="272" fill="#94a3b8">2/7 天覆盖</text>
+    <rect x="380" y="254" width="110" height="28" rx="14" fill="#16233a"/>
+    <text x="398" y="272" fill="#94a3b8">290 去重词</text>
+    <rect x="498" y="254" width="100" height="28" rx="14" fill="#16233a"/>
+    <text x="516" y="272" fill="#94a3b8">100% 纳入</text>
+    <rect x="606" y="254" width="110" height="28" rx="14" fill="#16233a"/>
+    <text x="624" y="272" fill="#94a3b8">17 个分组</text>
+  </g>
+
+  <rect x="252" y="300" width="440" height="196" rx="14" fill="#101a2b" stroke="#5eead4" stroke-opacity="0.28"/>
+  <text x="276" y="330" fill="#5eead4" font-family="Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="1">CANDIDATE  ·  可测款</text>
+  <text x="276" y="364" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700">PS5 Console</text>
+  <text x="276" y="388" fill="#64748b" font-family="Arial, sans-serif" font-size="11">原文：ps5 console  ·  信号分 53.2  ·  在榜 1/2 天</text>
+  <path d="M276 404H668" stroke="#243247"/>
+  <text x="276" y="428" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">证据：关键词本身命中可售品类，非新闻事件</text>
+  <text x="276" y="452" fill="#f59e0b" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11">风险：热榜不含在售价与销量，先小批量验证</text>
+  <text x="276" y="480" fill="#5eead4" font-family="Arial, sans-serif" font-size="11">SOURCE ↗  原始快照 ↗  看全字段 ↓</text>
+
+  <rect x="714" y="300" width="440" height="196" rx="14" fill="#101a2b" stroke="#a78bfa" stroke-opacity="0.28"/>
+  <text x="738" y="330" fill="#a78bfa" font-family="Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="1">LEAD  ·  导购不备货</text>
+  <text x="738" y="364" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700">Hermès International</text>
+  <text x="738" y="388" fill="#64748b" font-family="Arial, sans-serif" font-size="11">原文：hermès international  ·  品牌词  ·  在榜 1/2 天</text>
+  <path d="M738 404H1130" stroke="#243247"/>
+  <text x="738" y="428" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">证据：品牌 / 服务意向，适合联盟导购</text>
+  <text x="738" y="452" fill="#f59e0b" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11">风险：不做备货；价格波动大</text>
+  <text x="738" y="480" fill="#a78bfa" font-family="Arial, sans-serif" font-size="11">SOURCE ↗  证据原文 ↗  看全字段 ↓</text>
+
+  <text x="252" y="530" fill="#475569" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="10">界面示意：布局与字段按线上页面绘制，具体数字随每日报告变化</text>
+</svg>
