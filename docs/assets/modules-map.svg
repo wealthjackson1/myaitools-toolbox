@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-label="myaitools.icu 十二个前台模块全景">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d17"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="mc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#132033"/>
+      <stop offset="1" stop-color="#0c1422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="740" fill="url(#mbg)"/>
+  <text x="60" y="58" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="800">十二个模块，一个入口：今天先看什么，再做什么</text>
+  <text x="60" y="88" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14">全部公开可看、无需注册；每天更新，判定与来源都摆在页面上</text>
+
+  <g>
+    <rect x="60" y="116" width="256" height="150" rx="14" fill="url(#mc)" stroke="#5eead4" stroke-opacity="0.32"/>
+    <text x="82" y="148" fill="#5eead4" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">01 TOOLS</text>
+    <text x="82" y="176" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">AI 工具库</text>
+    <text x="82" y="202" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">1517 个 / 14 个场景</text>
+    <text x="82" y="224" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">只指官网，去推广参数</text>
+    <text x="82" y="250" fill="#475569" font-family="Arial, sans-serif" font-size="10">/ai-tools</text>
+  </g>
+  <g>
+    <rect x="336" y="116" width="256" height="150" rx="14" fill="url(#mc)" stroke="#a78bfa" stroke-opacity="0.32"/>
+    <text x="358" y="148" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">02 PULSE</text>
+    <text x="358" y="176" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">行业情报</text>
+    <text x="358" y="202" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">12 个行业 + 6 个栏目</text>
+    <text x="358" y="224" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">按变现相关度排，日周月年</text>
+    <text x="358" y="250" fill="#475569" font-family="Arial, sans-serif" font-size="10">/pulse</text>
+  </g>
+  <g>
+    <rect x="612" y="116" width="256" height="150" rx="14" fill="url(#mc)" stroke="#5eead4" stroke-opacity="0.32"/>
+    <text x="634" y="148" fill="#5eead4" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">03 TRENDS</text>
+    <text x="634" y="176" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">Trends 选品判定</text>
+    <text x="634" y="202" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">候选 / 线索 / 非商品</text>
+    <text x="634" y="224" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">141 条热词逐条过判定</text>
+    <text x="634" y="250" fill="#475569" font-family="Arial, sans-serif" font-size="10">/trends</text>
+  </g>
+  <g>
+    <rect x="888" y="116" width="252" height="150" rx="14" fill="url(#mc)" stroke="#fbbf24" stroke-opacity="0.32"/>
+    <text x="910" y="148" fill="#fbbf24" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">04 BOARDS</text>
+    <text x="910" y="176" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">三张垂直榜单</text>
+    <text x="910" y="202" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">GitHub / 自媒体 / 副业</text>
+    <text x="910" y="224" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">日周月年 + 进出榜</text>
+    <text x="910" y="250" fill="#475569" font-family="Arial, sans-serif" font-size="10">/hot</text>
+  </g>
+
+  <g>
+    <rect x="60" y="286" width="256" height="150" rx="14" fill="url(#mc)" stroke="#334155"/>
+    <text x="82" y="318" fill="#5eead4" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">05 BLUE OCEAN</text>
+    <text x="82" y="346" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">蓝海市场挖掘</text>
+    <text x="82" y="372" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">115 条赛道 · 蓝海分</text>
+    <text x="82" y="394" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">成本 / 净利率 / 建议价</text>
+    <text x="82" y="420" fill="#475569" font-family="Arial, sans-serif" font-size="10">blue.myaitools.icu</text>
+  </g>
+  <g>
+    <rect x="336" y="286" width="256" height="150" rx="14" fill="url(#mc)" stroke="#334155"/>
+    <text x="358" y="318" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">06 TRADE</text>
+    <text x="358" y="346" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">外贸买家作战台</text>
+    <text x="358" y="372" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">线索池 · 渠道打法 · 跟进</text>
+    <text x="358" y="394" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">开发信工厂 / 展会作战</text>
+    <text x="358" y="420" fill="#475569" font-family="Arial, sans-serif" font-size="10">customer-dev.myaitools.icu</text>
+  </g>
+  <g>
+    <rect x="612" y="286" width="256" height="150" rx="14" fill="url(#mc)" stroke="#334155"/>
+    <text x="634" y="318" fill="#f0abfc" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">07 MEDIA KIT</text>
+    <text x="634" y="346" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">自媒体工具箱</text>
+    <text x="634" y="372" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">11 平台链接解析</text>
+    <text x="634" y="394" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">文案提取 / 去水印 / 配音</text>
+    <text x="634" y="420" fill="#475569" font-family="Arial, sans-serif" font-size="10">media.myaitools.icu</text>
+  </g>
+  <g>
+    <rect x="888" y="286" width="252" height="150" rx="14" fill="url(#mc)" stroke="#334155"/>
+    <text x="910" y="318" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">08 ACCOUNT</text>
+    <text x="910" y="346" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">账户与访客序号</text>
+    <text x="910" y="372" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">注册 / 登录 / Pro 兑换码</text>
+    <text x="910" y="394" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">「您是今天第 N 位」</text>
+    <text x="910" y="420" fill="#475569" font-family="Arial, sans-serif" font-size="10">右下角常驻</text>
+  </g>
+
+  <g>
+    <rect x="60" y="456" width="256" height="150" rx="14" fill="url(#mc)" stroke="#334155"/>
+    <text x="82" y="488" fill="#5eead4" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">09 WECHAT</text>
+    <text x="82" y="516" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">微信伴侣</text>
+    <text x="82" y="542" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">本机通讯录台账</text>
+    <text x="82" y="564" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">备份恢复 / 撤回保护</text>
+    <text x="82" y="590" fill="#475569" font-family="Arial, sans-serif" font-size="10">/wxdump</text>
+  </g>
+  <g>
+    <rect x="336" y="456" width="256" height="150" rx="14" fill="url(#mc)" stroke="#334155"/>
+    <text x="358" y="488" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">10 PRINT</text>
+    <text x="358" y="516" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">云印打印</text>
+    <text x="358" y="542" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">上传文件即下单</text>
+    <text x="358" y="564" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">扫码支付 · 班级打印</text>
+    <text x="358" y="590" fill="#475569" font-family="Arial, sans-serif" font-size="10">/ciwei</text>
+  </g>
+  <g>
+    <rect x="612" y="456" width="256" height="150" rx="14" fill="url(#mc)" stroke="#334155"/>
+    <text x="634" y="488" fill="#f0abfc" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">11 CARD</text>
+    <text x="634" y="516" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">数字名片</text>
+    <text x="634" y="542" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">10 年 SRE · 代运维接单</text>
+    <text x="634" y="564" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">微信 / 邮箱 / SLA 口径</text>
+    <text x="634" y="590" fill="#475569" font-family="Arial, sans-serif" font-size="10">/about</text>
+  </g>
+  <g>
+    <rect x="888" y="456" width="252" height="150" rx="14" fill="url(#mc)" stroke="#5eead4" stroke-opacity="0.3"/>
+    <text x="910" y="488" fill="#5eead4" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">12 BRIEFING</text>
+    <text x="910" y="516" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">微信早报</text>
+    <text x="910" y="542" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">扫码订阅 · 每天 09:00</text>
+    <text x="910" y="564" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">模板消息，免费不用 Token</text>
+    <text x="910" y="590" fill="#475569" font-family="Arial, sans-serif" font-size="10">首页二维码</text>
+  </g>
+
+  <text x="60" y="654" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">另有五套后台（广告位 / CMS / 工具箱 / 运维监控 / 审计日志）不对外开放，统一二次验证</text>
+  <text x="60" y="690" fill="#475569" font-family="Arial, sans-serif" font-size="11">1517 tools · 14 categories · 12 industries · 3 boards · 115 blue-ocean niches · daily 09:00 briefing</text>
+</svg>

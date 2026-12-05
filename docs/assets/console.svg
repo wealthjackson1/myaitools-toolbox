@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="支撑前台每天更新的五套后台系统：广告位、CMS、自媒体工具箱、运维监控、审计日志">
+  <defs>
+    <linearGradient id="csbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d17"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="csc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#132033"/>
+      <stop offset="1" stop-color="#0c1422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="470" fill="url(#csbg)"/>
+  <text x="60" y="58" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="800">前台每天自动更新，是因为后面有五套系统在转</text>
+  <text x="60" y="88" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14">这部分不对外开放，但它是判断"这站能不能长期活着"的关键</text>
+
+  <!-- 5 cards -->
+  <g>
+    <rect x="60" y="116" width="208" height="200" rx="14" fill="url(#csc)" stroke="#334155"/>
+    <text x="80" y="150" fill="#5eead4" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">ADS</text>
+    <text x="80" y="180" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14.5" font-weight="700">广告位投放</text>
+    <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11.5" fill="#93a3b8">
+      <text x="80" y="208">曝光 / 点击 / CTR</text>
+      <text x="80" y="230">位次上下线</text>
+      <text x="80" y="252">CSV 导出对账</text>
+    </g>
+    <text x="80" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="10">/ads-admin</text>
+  </g>
+
+  <g>
+    <rect x="288" y="116" width="208" height="200" rx="14" fill="url(#csc)" stroke="#334155"/>
+    <text x="308" y="150" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">CMS</text>
+    <text x="308" y="180" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14.5" font-weight="700">内容与审核</text>
+    <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11.5" fill="#93a3b8">
+      <text x="308" y="208">文章 / 分类 / 媒体</text>
+      <text x="308" y="230">批量过审、状态机</text>
+      <text x="308" y="252">审核策略可配置</text>
+    </g>
+    <text x="308" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="10">/cms</text>
+  </g>
+
+  <g>
+    <rect x="516" y="116" width="208" height="200" rx="14" fill="url(#csc)" stroke="#334155"/>
+    <text x="536" y="150" fill="#f0abfc" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">TOOLBOX</text>
+    <text x="536" y="180" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14.5" font-weight="700">自媒体工具箱</text>
+    <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11.5" fill="#93a3b8">
+      <text x="536" y="208">工具与音色资产</text>
+      <text x="536" y="230">样音试听 / 审核</text>
+      <text x="536" y="252">批量上下架</text>
+    </g>
+    <text x="536" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="10">/toolbox-admin</text>
+  </g>
+
+  <g>
+    <rect x="744" y="116" width="208" height="200" rx="14" fill="url(#csc)" stroke="#334155"/>
+    <text x="764" y="150" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">OPS</text>
+    <text x="764" y="180" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14.5" font-weight="700">运维监控</text>
+    <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11.5" fill="#93a3b8">
+      <text x="764" y="208">采集任务健康度</text>
+      <text x="764" y="230">容量与错误率</text>
+      <text x="764" y="252">IP 防护 / 访问控制</text>
+    </g>
+    <text x="764" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="10">/ops</text>
+  </g>
+
+  <g>
+    <rect x="972" y="116" width="168" height="200" rx="14" fill="url(#csc)" stroke="#5eead4" stroke-opacity="0.35"/>
+    <text x="992" y="150" fill="#5eead4" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">AUDIT</text>
+    <text x="992" y="180" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14.5" font-weight="700">审计日志</text>
+    <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11.5" fill="#93a3b8">
+      <text x="992" y="208">全量事件留痕</text>
+      <text x="992" y="230">单条回放</text>
+      <text x="992" y="252">完整性校验</text>
+    </g>
+    <text x="992" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="10">/audit</text>
+  </g>
+
+  <!-- bottom bar -->
+  <rect x="60" y="348" width="1080" height="72" rx="14" fill="#0b1220" stroke="#334155"/>
+  <text x="84" y="378" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12.5">统一入口：五套后台共用一次二次验证（TOTP），登录日志、操作日志、导出动作都进审计</text>
+  <text x="84" y="402" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11.5">产品侧的一句话总结：一个人维护的站，靠的不是勤快，是"每次改动都有记录、每次出错都能回放"</text>
+</svg>
