@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="从公开数据源到可溯源输出的证据链">
+  <defs>
+    <linearGradient id="plbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d17"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="plc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#132033"/>
+      <stop offset="1" stop-color="#0c1422"/>
+    </linearGradient>
+    <marker id="plar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0 0L7 3L0 6Z" fill="#5eead4"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#plbg)"/>
+  <text x="60" y="58" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="800">证据链：每一个数字都能倒推回原文</text>
+  <text x="60" y="88" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14">关键不是抓得多，是第三层"判定"写得显式、可复查</text>
+
+  <!-- stage 1 -->
+  <rect x="60" y="130" width="196" height="196" rx="16" fill="url(#plc)" stroke="#334155"/>
+  <text x="82" y="166" fill="#5eead4" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">01 SOURCE</text>
+  <text x="82" y="198" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">公开源</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#93a3b8">
+    <text x="82" y="230">公开 RSS</text>
+    <text x="82" y="254">公开新闻 / 搜索</text>
+    <text x="82" y="278">公开热榜榜单</text>
+    <text x="82" y="302">Google Trends RSS</text>
+  </g>
+
+  <path d="M266 228H300" stroke="#5eead4" stroke-width="2" marker-end="url(#plar)"/>
+
+  <!-- stage 2 -->
+  <rect x="310" y="130" width="196" height="196" rx="16" fill="url(#plc)" stroke="#334155"/>
+  <text x="332" y="166" fill="#5eead4" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">02 CLEAN</text>
+  <text x="332" y="198" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">清洗与去重</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#93a3b8">
+    <text x="332" y="230">保留原始数值</text>
+    <text x="332" y="254">跨日期关键词合并</text>
+    <text x="332" y="278">记录快照时间</text>
+    <text x="332" y="302">不做静默改写</text>
+  </g>
+
+  <path d="M516 228H550" stroke="#5eead4" stroke-width="2" marker-end="url(#plar)"/>
+
+  <!-- stage 3 highlighted -->
+  <rect x="560" y="118" width="212" height="220" rx="16" fill="#0f2430" stroke="#5eead4" stroke-opacity="0.55"/>
+  <text x="584" y="156" fill="#5eead4" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">03 JUDGE</text>
+  <text x="584" y="190" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">显式判定</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#c5d3e5">
+    <text x="584" y="222">候选：有商品词 + 在售信号</text>
+    <text x="584" y="246">线索：消费意图，未成商品</text>
+    <text x="584" y="270">非商品：赛事 / 时政 / 人物</text>
+  </g>
+  <rect x="584" y="292" width="164" height="28" rx="14" fill="#5eead4" opacity="0.13"/>
+  <text x="598" y="311" fill="#5eead4" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="700">判错也能被指出来</text>
+
+  <path d="M782 228H816" stroke="#5eead4" stroke-width="2" marker-end="url(#plar)"/>
+
+  <!-- stage 4 -->
+  <rect x="826" y="130" width="150" height="196" rx="16" fill="url(#plc)" stroke="#334155"/>
+  <text x="848" y="166" fill="#5eead4" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">04 OUTPUT</text>
+  <text x="848" y="198" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">可溯源结果</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#93a3b8">
+    <text x="848" y="230">中文名</text>
+    <text x="848" y="254">原始值 / 榜位</text>
+    <text x="848" y="278">地区 + 时间</text>
+    <text x="848" y="302">来源 ↗</text>
+  </g>
+
+  <path d="M986 228H1020" stroke="#5eead4" stroke-width="2" marker-end="url(#plar)"/>
+
+  <!-- stage 5 -->
+  <rect x="1030" y="130" width="112" height="196" rx="16" fill="url(#plc)" stroke="#334155"/>
+  <text x="1052" y="166" fill="#5eead4" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">05 SHIP</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#c5d3e5">
+    <text x="1052" y="200">网页</text>
+    <text x="1052" y="226">微信早报</text>
+    <text x="1052" y="252">Markdown</text>
+    <text x="1052" y="278">导出</text>
+  </g>
+  <text x="60" y="366" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">不登录 · 不绕验证码 · 不抓授权后台；热榜不等于销量，覆盖率不足会写清楚差在哪</text>
+</svg>

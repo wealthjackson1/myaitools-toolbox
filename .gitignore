@@ -1,0 +1,16 @@
+# 敏感配置与本地数据：永远不要提交
+config.json
+config.*.json
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+data/
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="三层判定示意图：候选、线索、非商品，以及 0 候选也是一种结论">
+  <defs>
+    <linearGradient id="jdbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d17"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="jdc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#132033"/>
+      <stop offset="1" stop-color="#0c1422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="480" fill="url(#jdbg)"/>
+  <text x="60" y="58" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="800">同一条热搜，会被判成三种东西</text>
+  <text x="60" y="88" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14">判定标准写在页面上，不是藏在一个看不懂的分数里</text>
+
+  <!-- candidate -->
+  <rect x="60" y="118" width="352" height="240" rx="18" fill="url(#jdc)" stroke="#5eead4" stroke-opacity="0.4"/>
+  <rect x="84" y="142" width="74" height="26" rx="13" fill="#5eead4" opacity="0.16"/>
+  <text x="98" y="160" fill="#5eead4" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="700">商品候选</text>
+  <text x="84" y="200" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700">能直接下单的东西</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12.5" fill="#93a3b8">
+    <text x="84" y="232">判定依据：商品词 + 在售形态 + 持续在榜</text>
+    <text x="84" y="258">你要做的事：找同款货源、比价、看评价</text>
+  </g>
+  <rect x="84" y="282" width="304" height="52" rx="9" fill="#0b1220" stroke="#334155"/>
+  <text x="98" y="303" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">示例：某类家居小件 · 连续 4 天在榜</text>
+  <text x="98" y="322" fill="#64748b" font-family="Arial, sans-serif" font-size="10">原始热度值 · 地区 · 快照时间 · SOURCE ↗</text>
+
+  <!-- lead -->
+  <rect x="424" y="118" width="352" height="240" rx="18" fill="url(#jdc)" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <rect x="448" y="142" width="74" height="26" rx="13" fill="#a78bfa" opacity="0.16"/>
+  <text x="462" y="160" fill="#c4b5fd" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="700">消费线索</text>
+  <text x="448" y="200" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700">有花钱意图，还没成商品</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12.5" fill="#93a3b8">
+    <text x="448" y="232">判定依据：品牌 / 服务 / 场景词，无标准品</text>
+    <text x="448" y="258">你要做的事：记下来，等它长成商品</text>
+  </g>
+  <rect x="448" y="282" width="304" height="52" rx="9" fill="#0b1220" stroke="#334155"/>
+  <text x="462" y="303" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">示例：某本地服务搜索量突增</text>
+  <text x="462" y="322" fill="#64748b" font-family="Arial, sans-serif" font-size="10">不做 SKU 猜测 · 不编价格</text>
+
+  <!-- non product -->
+  <rect x="788" y="118" width="352" height="240" rx="18" fill="url(#jdc)" stroke="#475569"/>
+  <rect x="812" y="142" width="74" height="26" rx="13" fill="#475569" opacity="0.3"/>
+  <text x="826" y="160" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="700">非商品热点</text>
+  <text x="812" y="200" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700">热度很高，但不是生意</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12.5" fill="#93a3b8">
+    <text x="812" y="232">判定依据：赛事 / 时政 / 人物 / 娱乐事件</text>
+    <text x="812" y="258">你要做的事：别碰，把时间省下来</text>
+  </g>
+  <rect x="812" y="282" width="304" height="52" rx="9" fill="#0b1220" stroke="#334155"/>
+  <text x="826" y="303" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12">示例：当天 141 条热搜属于这一类</text>
+  <text x="826" y="322" fill="#64748b" font-family="Arial, sans-serif" font-size="10">留在源数据里，不进「今日项目」</text>
+
+  <!-- bottom callout -->
+  <rect x="60" y="382" width="1080" height="60" rx="14" fill="#0f2430" stroke="#5eead4" stroke-opacity="0.35"/>
+  <text x="84" y="418" fill="#5eead4" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800">所以某天的首屏会直接写：0 商品候选 / 3 消费线索</text>
+  <text x="560" y="418" fill="#9bb0c9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="13">不凑数，比凑数难得多 —— 这是整个项目最较真的地方</text>
+</svg>
