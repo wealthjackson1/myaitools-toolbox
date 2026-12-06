@@ -110,7 +110,7 @@ GitHub 榜看的是**新增 Star、进出榜、模块分布**：当天新增 5.9
 
 <img src="https://myaitools.icu/static/shots/05-hot-media.jpg" alt="自媒体热榜实拍" width="100%" />
 
-<img src="https://myaitools.icu/static/shots/06-hot-gig.jpg" alt="副业雷达实拍" width="100%" />
+<img src="https://myaitools.icu/static/shots/06-hot-gig.jpg" alt="AI副业搞钱实拍" width="100%" />
 
 <img src="docs/assets/hot-lists.svg" alt="三张垂直榜单的分工" width="100%" />
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="三张垂直榜单：GitHub 热榜、自媒体热榜、副业雷达">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="三张垂直榜单：GitHub 热榜、自媒体热榜、AI副业搞钱">
   <defs>
     <linearGradient id="hlbg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#080d17"/>
@@ -40,7 +40,7 @@
   <rect x="788" y="116" width="352" height="248" rx="16" fill="url(#hlc)" stroke="#fbbf24" stroke-opacity="0.32"/>
   <rect x="812" y="140" width="86" height="26" rx="13" fill="#fbbf24" opacity="0.16"/>
   <text x="826" y="158" fill="#fbbf24" font-family="Arial, sans-serif" font-size="11.5" font-weight="700">GIG</text>
-  <text x="812" y="196" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">副业雷达</text>
+  <text x="812" y="196" fill="#f1f5f9" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">AI副业搞钱</text>
   <text x="812" y="222" fill="#93a3b8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="12.5">今天副业侧在卖什么</text>
   <rect x="812" y="242" width="304" height="42" rx="8" fill="#0b1220" stroke="#334155"/>
   <text x="826" y="268" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="11.5">↑ 品类 · 价格带 · 交付形态</text>
