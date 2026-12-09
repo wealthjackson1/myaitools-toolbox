@@ -100,6 +100,8 @@
 
 单条字段固定：**解决什么 / 谁适合先用 / 上手难度 / 免费额度 / 是否国产 / 有无 API / 为什么留它**。链接只指官方入口，去掉推广参数和中转页。
 
+想直接看实现：**[`ai-tools/`](ai-tools/)** 是这一页的纯静态版——1488 条已脱敏数据 + 一个 HTML + 三个 CSS，原生 JS 无构建，`python -m http.server` 就能跑；推广参数、邀请码、分销短链的清洗规则也一并公开。
+
 <img src="https://myaitools.icu/static/shots/13-category.jpg" alt="写作文案分类页实拍" width="100%" />
 
 <p align="center"><sub>分类页示例：写作 98 个工具，标题与描述各自独立，能被搜索到</sub></p>
